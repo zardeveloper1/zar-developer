@@ -21,8 +21,8 @@ from aiogram.types import (
 # ─────────────────────────────────────────────
 #  CONFIG
 # ─────────────────────────────────────────────
-BOT_TOKEN: str = os.getenv("BOT_TOKEN", "YOUR_BOT_TOKEN_HERE")
-ADMIN_ID: int = int(os.getenv("ADMIN_ID", "123456789"))
+BOT_TOKEN: str = os.getenv("BOT_TOKEN", "8185440589:AAF2zWU6gG-LWKCX3kUdnFrSGcCCRG_59OU")
+ADMIN_ID: int = int(os.getenv("ADMIN_ID", "8692969555"))
 PORT: int = int(os.environ.get("PORT", 8080))
 DB_PATH: str = "users.db"
 
